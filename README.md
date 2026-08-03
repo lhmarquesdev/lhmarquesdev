@@ -11,7 +11,8 @@
 🚀 Tenho grande interesse em Inteligência Artificial, automação e organização de processos. Busco utilizar a tecnologia para otimizar o tempo e tornar o desenvolvimento de projetos mais rápido, eficiente e organizado.
 
 📝 Além dos projetos em que atuo profissionalmente, mantenho uma rotina constante de estudos para construir um conhecimento técnico amplo e avançado. Meu objetivo é contribuir futuramente com projetos relevantes, ampliar minha visão sobre inovação e participar ativamente do avanço da tecnologia.
-<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmMyeHJodXd2dXczaXI3MHFzN3FzMmM1am1ybm9uZzFsbWZ3MG84dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/frSfC5NcmyF7q/giphy.gif" width="10%" />
+
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmMyeHJodXd2dXczaXI3MHFzN3FzMmM1am1ybm9uZzFsbWZ3MG84dSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/frSfC5NcmyF7q/giphy.gif" width="20%" />
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/luis-henrique-marques-508ba126b/)
