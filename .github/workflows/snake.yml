@@ -12,7 +12,7 @@ jobs:
       - name: generate-snake-game-from-github-contribution-grid
         uses: Platane/snk@v3.3.0
         with:
-          github_user_name: LHenrique-Marques
+          github_user_name: lhmarquesdev
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake.gif
