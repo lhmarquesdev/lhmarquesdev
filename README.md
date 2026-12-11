@@ -14,7 +14,6 @@ Analista de Desenvolvimento na **Wescctech**. Gosto de entender como os sistemas
 - 🐧 Me sinto em casa no **Linux**, no terminal e em servidores via **SSH**
 - 🐳 Trabalho com **Docker** e **Docker Compose** no dia a dia
 - 🤖 Acompanho de perto **Inteligência Artificial** e como ela muda a forma de desenvolver
-- 📚 Sigo estudando programação para aprofundar a base técnica
 
 ### 🛠️ Ferramentas
 
@@ -23,8 +22,9 @@ Analista de Desenvolvimento na **Wescctech**. Gosto de entender como os sistemas
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
-**Estudando:**
+**Noções básicas:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
