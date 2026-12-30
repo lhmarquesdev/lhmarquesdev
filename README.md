@@ -1,40 +1,41 @@
-## Olá, eu sou Henrique Marques 👋
+<a href="https://www.lhmarquesdev.com.br/"><img src="https://www.lhmarquesdev.com.br/img/og.png" alt="Luis Henrique Marques. Do problema do cliente até a versão no ar. lhmarquesdev.com.br" width="100%"></a>
 
-Analista de Desenvolvimento na **Wescctech**. Gosto de entender como os sistemas se encaixam, de organizar processos e de automatizar o caminho do código até a produção.
+## Olá, eu sou Luis Henrique Marques 👋
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-henrique-marques-508ba126b/)
-[![Portfólio](https://img.shields.io/badge/Portfólio-222222?logo=vercel&logoColor=white)](https://www.lhmarquesdev.com.br/)
+Analista de Desenvolvimento II na **Wescctech**, em Porto Alegre. Entrei pelo suporte técnico e hoje respondo por cinco sistemas: entendo o que o cliente precisa, adapto a solução, desenvolvo com IA e levo cada mudança até a produção.
 
----
+[![Portfólio](https://img.shields.io/badge/Portfólio-05181d?style=for-the-badge&logo=vercel&logoColor=white)](https://www.lhmarquesdev.com.br/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/luis-henrique-marques-508ba126b/)
 
-### 🚀 Sobre mim
+### Sistemas pelos quais respondo
 
-- 🧩 Me interesso por **arquitetura de sistemas**, **DevOps** e **automação**
-- 🔁 Curto montar fluxos de desenvolvimento organizados: branches, releases versionadas e deploy automatizado
-- 🐧 Me sinto em casa no **Linux**, no terminal e em servidores via **SSH**
-- 🐳 Trabalho com **Docker** e **Docker Compose** no dia a dia
-- 🤖 Acompanho de perto **Inteligência Artificial** e como ela muda a forma de desenvolver
+| Sistema | O que é | Meu papel |
+| --- | --- | --- |
+| **Eloom** | Plataforma omnichannel de atendimento | Gerencio, mantenho e desenvolvo melhorias |
+| **Ohara** | Base de conhecimento que as IAs consultam por MCP | Fiz do zero |
+| **Wescc Chat** | Chat interno com chamadas e agenda | Fiz do zero |
+| **LinkTri** | Página de links para cada cliente, com painel único | Fiz do zero |
+| **Mapa Inteligente** | Solicitações dos cidadãos vistas no mapa | Melhorei e gerencio |
 
-### 🛠️ Ferramentas
+O código é da empresa. As telas, com dados fictícios, estão no [portfólio](https://www.lhmarquesdev.com.br/#sistemas).
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
+### Como eu trabalho
 
-**Noções básicas:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+**Problema do cliente → solução → desenvolvimento com IA → pull request → homologação → produção**
 
-### 🎓 Formação
+Cada mudança passa por revisão e nota de release. O deploy roda no GitHub Actions, com teste de saúde e rollback.
 
-- Análise e Desenvolvimento de Sistemas (ADS)
+### Projetos pessoais e de estudo
 
----
+- [**CarApp**](https://github.com/lhmarquesdev/CarApp): venda de veículos com IA, em NestJS e MySQL
+- [**DevTools**](https://github.com/lhmarquesdev/devtools-henrique): ferramentas online para o dia a dia, em Next.js
+- [**auth-api**](https://github.com/lhmarquesdev/auth-api): API de cadastro e login com NestJS, Prisma e JWT
+- [**portfolio**](https://github.com/lhmarquesdev/portfolio): o código do meu site, com a sala em 3D
 
-### 🐍 Minhas contribuições
+### O que eu uso
 
-![Snake animation](https://github.com/lhmarquesdev/lhmarquesdev/blob/output/github-contribution-grid-snake.svg)
+**No dia a dia:** Claude, Git, GitHub Actions, Docker, Docker Compose, PostgreSQL, Linux, SSH e Nginx  
+**Noções básicas:** Python, JavaScript e HTML  
+**Certificados:** AWS Academy Cloud Foundations, Git e GitHub, Python e JavaScript ([ver todos](https://www.lhmarquesdev.com.br/#certificados))
+
+![Cobrinha percorrendo o meu gráfico de contribuições](https://raw.githubusercontent.com/lhmarquesdev/lhmarquesdev/output/github-contribution-grid-snake.svg)
