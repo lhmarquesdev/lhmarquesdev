@@ -1,4 +1,6 @@
-<a href="https://www.lhmarquesdev.com.br/"><img src="https://www.lhmarquesdev.com.br/img/og.png" alt="Luis Henrique Marques. Do problema do cliente até a versão no ar. lhmarquesdev.com.br" width="100%"></a>
+<a href="https://www.lhmarquesdev.com.br/"><img src="img/sala.webp" alt="Câmeras da sala em 3D: a equipe trabalhando, a minha mesa com o Claude e um pull request abertos, e a vista para o Guaíba" width="100%"></a>
+
+<p align="center"><sub>A sala onde eu trabalho, em 3D. <a href="https://www.lhmarquesdev.com.br/">Abra o site para controlar as câmeras</a>.</sub></p>
 
 ## Olá, eu sou Luis Henrique Marques 👋
 
@@ -24,6 +26,10 @@ O código é da empresa. As telas, com dados fictícios, estão no [portfólio](
 **Problema do cliente → solução → desenvolvimento com IA → pull request → homologação → produção**
 
 Cada mudança passa por revisão e nota de release. O deploy roda no GitHub Actions, com teste de saúde e rollback.
+
+<a href="https://www.lhmarquesdev.com.br/#deploy"><img src="img/deploy.webp" alt="Pátio de containers em 3D: um dev manda o pull request, eu aprovo, a versão passa pela homologação e o guindaste leva o container para a produção" width="100%"></a>
+
+<p align="center"><sub>Demonstração do fluxo de deploy. <a href="https://www.lhmarquesdev.com.br/#deploy">Veja rodando ao vivo no site</a>.</sub></p>
 
 ### Projetos pessoais e de estudo
 
