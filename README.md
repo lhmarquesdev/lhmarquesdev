@@ -44,4 +44,8 @@ Cada mudança passa por revisão e nota de release. O deploy roda no GitHub Acti
 **Noções básicas:** Python, JavaScript e HTML  
 **Certificados:** AWS Academy Cloud Foundations, Git e GitHub, Python e JavaScript ([ver todos](https://www.lhmarquesdev.com.br/#certificados))
 
+### Meu prédio no Git City
+
+<a href="https://www.thegitcity.com/dev/lhmarquesdev"><img src="https://www.thegitcity.com/dev/lhmarquesdev/opengraph-image" alt="Cartão do meu prédio no Git City, com nível, posição e contribuições" width="70%"></a>
+
 ![Cobrinha percorrendo o meu gráfico de contribuições](https://raw.githubusercontent.com/lhmarquesdev/lhmarquesdev/output/github-contribution-grid-snake.svg)
